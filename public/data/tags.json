@@ -1,0 +1,1458 @@
+[
+  {
+    "tag": "EX-001.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-001.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-001.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-001.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "EX-001.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-001.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "EX-001.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HD-002.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-002.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-002.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-002.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "HD-002.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-002.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HD-002.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "DR-003.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-003.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-003.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-003.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "DR-003.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-003.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "DR-003.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HD-004.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-004.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-004.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-004.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "HD-004.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "HD-004.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HD-004.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-005.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-005.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-005.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-005.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "BN-005.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-005.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-005.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-006.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-006.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-006.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-006.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CV-006.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-006.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-006.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "EX-007.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-007.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-007.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-007.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "EX-007.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "EX-007.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "EX-007.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CR-101.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-101.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-101.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-101.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CR-101.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-101.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CR-101.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-102.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-102.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-102.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-102.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CV-102.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-102.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-102.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-103.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-103.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-103.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-103.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "BN-103.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-103.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-103.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CR-104.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-104.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-104.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-104.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CR-104.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CR-104.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CR-104.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "SC-105.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "SC-105.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "SC-105.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "SC-105.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "SC-105.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "SC-105.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "SC-105.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FD-106.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-106.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-106.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-106.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FD-106.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-106.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FD-106.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-107.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-107.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-107.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-107.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "BN-107.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-107.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-107.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-201.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-201.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-201.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-201.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "ML-201.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-201.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-201.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-202.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-202.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-202.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-202.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "PU-202.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-202.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-202.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HC-203.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "HC-203.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "HC-203.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "HC-203.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "HC-203.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "HC-203.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HC-203.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-204.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-204.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-204.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-204.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "ML-204.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-204.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-204.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-205.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-205.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-205.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-205.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "ML-205.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "ML-205.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ML-205.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CL-206.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CL-206.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CL-206.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CL-206.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CL-206.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CL-206.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CL-206.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "SU-207.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "SU-207.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "SU-207.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "SU-207.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "SU-207.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "SU-207.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "SU-207.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FD-208.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-208.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-208.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-208.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FD-208.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FD-208.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FD-208.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FL-301.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-301.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-301.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-301.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FL-301.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-301.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FL-301.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FL-302.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-302.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-302.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-302.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FL-302.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FL-302.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FL-302.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-303.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-303.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-303.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-303.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TH-303.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-303.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-303.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-304.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-304.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-304.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-304.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TK-304.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-304.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-304.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-305.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-305.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-305.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-305.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "PU-305.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-305.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-305.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BL-306.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "BL-306.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "BL-306.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "BL-306.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "BL-306.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "BL-306.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BL-306.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-307.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-307.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-307.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-307.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TK-307.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-307.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-307.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-601.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-601.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-601.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-601.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TH-601.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-601.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-601.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FP-602.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-602.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-602.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-602.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FP-602.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-602.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FP-602.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "VF-603.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "VF-603.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "VF-603.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "VF-603.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "VF-603.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "VF-603.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "VF-603.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-604.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-604.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-604.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-604.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TK-604.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-604.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-604.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-605.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-605.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-605.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-605.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "PU-605.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-605.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-605.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FP-606.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-606.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-606.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-606.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FP-606.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FP-606.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FP-606.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-607.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-607.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-607.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-607.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TH-607.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TH-607.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TH-607.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "DR-501.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-501.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-501.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-501.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "DR-501.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "DR-501.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "DR-501.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FV-502.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "FV-502.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "FV-502.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "FV-502.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "FV-502.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "FV-502.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "FV-502.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-503.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-503.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-503.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-503.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CV-503.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CV-503.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CV-503.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "GS-504.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "GS-504.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "GS-504.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "GS-504.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "GS-504.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "GS-504.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "GS-504.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ST-505.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "ST-505.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "ST-505.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "ST-505.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "ST-505.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "ST-505.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "ST-505.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "WH-506.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "WH-506.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "WH-506.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "WH-506.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "WH-506.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "WH-506.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "WH-506.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "LD-507.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "LD-507.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "LD-507.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "LD-507.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "LD-507.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "LD-507.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "LD-507.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-508.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-508.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-508.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-508.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "BN-508.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "BN-508.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "BN-508.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-401.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-401.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-401.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-401.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TK-401.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TK-401.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TK-401.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-402.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-402.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-402.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-402.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "PU-402.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-402.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-402.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TR-403.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "TR-403.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "TR-403.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "TR-403.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "TR-403.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "TR-403.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "TR-403.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CM-404.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "CM-404.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "CM-404.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "CM-404.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "CM-404.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "CM-404.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "CM-404.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HX-405.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "HX-405.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "HX-405.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "HX-405.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "HX-405.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "HX-405.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "HX-405.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "VV-406.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "VV-406.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "VV-406.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "VV-406.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "VV-406.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "VV-406.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "VV-406.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "EC-407.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "EC-407.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "EC-407.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "EC-407.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "EC-407.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "EC-407.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "EC-407.DO",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-408.PV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-408.SP",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-408.MV",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-408.AI",
+    "unit": "°C"
+  },
+  {
+    "tag": "PU-408.AO",
+    "unit": "%"
+  },
+  {
+    "tag": "PU-408.DI",
+    "unit": "0/1"
+  },
+  {
+    "tag": "PU-408.DO",
+    "unit": "0/1"
+  }
+]
